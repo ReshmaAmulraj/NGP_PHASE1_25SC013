@@ -1,0 +1,136 @@
+1.Railway time Vailidation:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+		int h = obj.nextInt();
+		int m = obj.nextInt();
+		int s = obj.nextInt();
+		if((h>=0&&h<=23)&&(m>=0&&m<=59)&&(s>=0&&s<=59))
+		    System.out.print("VALID");
+		else
+		    System.out.print("INVALID");
+		
+	}
+}
+2.Switch case
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        switch(a){
+            case 1:
+                System.out.print("CSE");
+                break;
+            case 2:
+                System.out.print("EEE");
+                break;
+            case 3:
+                System.out.print("CSBS");
+                break;
+            case 4:
+                System.out.print("CS");
+                break;
+            case 5:
+                System.out.print("AIML");
+                break;
+            default:
+                System.out.print("INVALID");
+        }
+       
+    }
+}
+Q-3(CALCULATION)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        char n = sc.next().charAt(0);
+        switch(n){
+            case '+':
+                System.out.print(a+b);
+                break;
+            case '-':
+                System.out.print(a-b);
+                break;
+            case '*':
+                System.out.print(a*b);
+                break;
+            case '/':
+                System.out.print(a/b);
+                break;
+            case '%':
+                System.out.print(a%b);
+                break;
+            default:
+                System.out.print("INVALID");
+        }
+       
+    }
+}
+4.Printing the numbers between the given range
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+		System.out.println("Enter Starting range:");
+		int a = obj.nextInt();		
+		System.out.println("Enter Ending range:");
+		int b = obj.nextInt();
+		for(;a<=b;a++)
+		    {
+		        System.out.println(a);
+		    }
+		}
+}
+4.Finding Factors
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+		int i;
+		System.out.println("Enter number:");
+		int a = obj.nextInt();
+		for(i=1;i<=a;i++)
+		    if(a%i==0)
+		    System.out.print(i+" ");
+		}
+}
+             OR
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+		int i;
+		System.out.println("Enter number:");
+		int a = obj.nextInt();
+		for(i=1;i<=a/2;i++)
+		    if(a%i==0)
+		    System.out.print(i+" ");
+		System.out.print(a);
+		}
+}
+5.Factorial of the given number:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+		int i;
+		System.out.println("Enter number:");
+		int a = obj.nextInt();
+		int fact = 1;
+		for(i=1;i<=a;i++)
+		    fact*=i;
+		System.out.print(fact);
+		}
+}
+
+
