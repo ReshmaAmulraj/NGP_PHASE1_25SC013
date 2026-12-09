@@ -42,7 +42,7 @@ class Main{
        
     }
 }
-Q-3(CALCULATION)
+3.CALCULATION
 import java.util.*;
 class Main{
     public static void main(String[] args){
