@@ -88,7 +88,7 @@ public class Main
 		    }
 		}
 }
-4.Finding Factors
+5.Finding Factors
 import java.util.*;
 public class Main
 {
@@ -117,7 +117,7 @@ public class Main
 		System.out.print(a);
 		}
 }
-5.Factorial of the given number:
+6.Factorial of the given number:
 import java.util.*;
 public class Main
 {
@@ -131,6 +131,97 @@ public class Main
 		    fact*=i;
 		System.out.print(fact);
 		}
+}
+or
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+		int n = obj.nextInt();
+		int sum = 0;
+		while(n!=0){
+		    int d = n%10;
+		    sum = sum+d;
+		    n=n/10;
+		   
+		}
+		System.out.print("Sum of the digits:"+sum);
+		
+	}
+}
+7.(tables program)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        for(int i =1;i<=n;i++){
+            System.out.println(i+"*"+m+"="+i*m);
+        }
+    }
+}
+WITHOUT USING * OPERATOR
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        int ans = 0;
+        for(int i =1;i<=n;i++){
+            ans=ans+m;
+            System.out.println(i+"*"+m+"="+ans);
+        }
+    }
+}
+8.COUNT THE NO OF DIGITS 
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int count = 0;
+        while(n!=0){
+            n=n/10;
+            count+=1;
+        }
+        System.out.print(count);
+
+    }
+}
+9.SUM THE GIVEN NO OF DIGITS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        while(n!=0){
+            int d=n%10;
+            sum=sum+d;
+            n=n/10;
+        }
+        System.out.print(sum);
+
+    }
+}
+10.Reverse of the digits
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+		int n = obj.nextInt();
+		int ans = 0;
+		while(n!=0){
+		    int d = n%10;
+		    ans = (ans*10)+d;
+		    n=n/10;
+		   }
+		System.out.print("reverse of the digits:"+ans);
+	}
 }
 
 
