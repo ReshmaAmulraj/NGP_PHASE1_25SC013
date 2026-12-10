@@ -55,9 +55,54 @@ class Main{
                 break;}
             }
         }
-        if(c==0){
+        if(c<1){
             System.out.print("Prime Number.");
         }
             
+    }
+}
+2.Finding the prime number between the given range.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int s = sc.nextInt();
+        int e = sc.nextInt();
+        for(int j=s;j<=e;j++){
+            int c = 0;
+            for(int i=2;i<=j/2;i++){
+                if(j%i==0){
+                c++;
+                break;
+                }
+            }
+            if(c==0){
+                System.out.print(j+" ");
+            }
+        }    
+    }
+}
+        OR
+RANGE FROM 0 TO N NUMBERS.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int s = sc.nextInt();
+        int e = sc.nextInt();
+        while(s<=1)
+         s=s+1;
+        for(int j=s;j<=e;j++){
+            int c = 0;
+            for(int i=2;i<=j/2;i++){
+                if(j%i==0){
+                c++;
+                break;
+                }
+            }
+            if(c==0){
+                System.out.print(j+" ");
+            }
+        }    
     }
 }
