@@ -56,7 +56,7 @@ class Main{
             }
         }
         if(c==0){
-            System.out.print("Prime Numenr.");
+            System.out.print("Prime Number.");
         }
             
     }
