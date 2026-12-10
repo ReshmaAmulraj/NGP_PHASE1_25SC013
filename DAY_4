@@ -132,7 +132,7 @@ class Main{
     }
 }
 4.Printing Pattern
-Output:
+(i) Output:
     *****
    *****
   *****
@@ -149,6 +149,76 @@ class Main{
             for(col=0;col<n-row-1;col++)
             System.out.print(" ");
             for(col=0;col<n;col++)
+            System.out.print("*");
+        }
+        
+    }
+}
+(ii) Output:
+*****
+ *****
+  *****
+   *****
+    *****
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<row;col++)
+            System.out.print(" ");
+            for(col=0;col<n;col++)
+            System.out.print("*");
+        }
+        
+    }
+}
+(iii)output:
+**********
+**** ****
+***  ***
+**   **
+*    *
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<n-row;col++)
+            System.out.print("*");
+            for(col=0;col<=row-1;col++)
+            System.out.print(" ");
+            for(col=0;col<n-row;col++)
+            System.out.print("*");
+        }
+        
+    }
+}
+(iv)Output:
+*    *
+**   **
+***  ***
+**** ****
+**********
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<=row;col++)
+            System.out.print("*");
+            for(col=0;col<n-row-1;col++)
+            System.out.print(" ");
+            for(col=0;col<=row;col++)
             System.out.print("*");
         }
         
