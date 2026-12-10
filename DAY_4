@@ -363,4 +363,148 @@ class Main{
         }
     }
 }
-(xi)Output:
+5.Pattern using Numbers.
+(i)import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<n;col++)
+            System.out.print(row+1);
+        }
+    }
+}
+OUTPUT:
+11111
+22222
+33333
+44444
+55555
+(ii)import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<=row;col++)
+            System.out.print(row+1);
+        }
+    }
+}
+OUTPUT:
+1
+22
+333
+4444
+55555
+(iii)import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<n-row;col++)
+            System.out.print(col+1);
+        }
+    }
+}
+OUTPUT:
+12345
+1234
+123
+12
+1
+(iv)import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row,d=1;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<=row;col++)
+            System.out.print(d++ +" " );
+        }
+    }
+}
+OUTPUT:
+1
+2  3 
+4  5  6
+7  8  9  10
+11 12 13 14 15
+(v)import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row,d=1;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<n;col++)
+            System.out.print(d++ +" " );
+        }
+    }
+}
+OUTPUT:
+1 2 3 4 5
+6 7 8 9 10
+11 12 13 14 15
+16 17 18 19 20
+21 22 23 24 25
+(vi)import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<=row;col++)
+            System.out.print((col+1)+" ");
+        }
+    }
+}
+OUTPUT:
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+(vii)import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int col,row;
+        for(row=0;row<n-1;row++,System.out.println())
+        {
+            for(col=0;col<=row;col++)
+            System.out.print((row+1)+" ");
+        }
+        for(row=0;row<n;row++,System.out.println())
+        {
+            for(col=0;col<n-row;col++)
+            System.out.print((n-row)+" ");
+        }
+
+        
+    }
+}
+OUTPUT:
+1
+22
+333
+4444
+55555
+4444
+333
+22
+1
