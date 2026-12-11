@@ -1,0 +1,70 @@
+1.Square pattern:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int row,col;
+		for(row=0;row<n;row++,System.out.println()){
+		    for(col=0;col<n;col++){
+		        if(row==0||row==n-1||col==0||col==n-1)
+		            System.out.print("*");
+		        else
+		            System.out.print(" ");
+		    }
+		}
+	}
+}
+Output:
+****
+*  *
+*  *
+****
+2.X-Shape Pattern:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int row,col;
+		for(row=0;row<n;row++,System.out.println()){
+		    for(col=0;col<n;col++){
+		        if(row==col||row+col==n-1)
+		            System.out.print("*");
+		        else
+		            System.out.print(" ");
+		    }
+		}
+	}
+}
+Output:
+*     *
+ *   *
+   *
+ *   *
+*     *
+4.0 and 1 Pattern.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int row,col;
+		for(row=0;row<n;row++,System.out.println()){
+		    for(col=0;col<n;col++){
+		        if((row+col)%2==0)
+		            System.out.print("0");
+		        else
+		            System.out.print("1");
+		    }
+		}
+	}
+}
+Output:
+0101
+1010
+0101
+1010
