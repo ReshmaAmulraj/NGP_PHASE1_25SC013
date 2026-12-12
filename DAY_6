@@ -1,4 +1,4 @@
-LEETCODE PROBLEMS: 
+LEETCODE PROBLEMS:
 1.MISSING NUMBERS - 268
 import java.util.*;
 public class Main
