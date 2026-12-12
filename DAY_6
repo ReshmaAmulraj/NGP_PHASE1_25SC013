@@ -1,4 +1,5 @@
-1.LEETCODE (MISSING NUMBERS-268)
+LEETCODE PROBLEMS: 
+1.MISSING NUMBERS - 268
 import java.util.*;
 public class Main
 {
@@ -14,8 +15,23 @@ public class Main
 		int ans=n*(n+1)/2;
 		int m=ans-sum;
 		System.out.print(m);
-		
-		
-	    
 	}
+}
+2.SINGLE NUMBER - 136
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc = new Scanner (System.in);
+        int n= sc.nextInt();
+        int sum=0;
+        int arr[]=new int[n];
+        for(int i = 0;i<n-1;i++){
+            arr[i]=sc.nextInt();
+        }
+        for( int i=0;i<n;i++){
+            sum ^= i;
+        }
+        System.out.print(sum);
+       
+    }
 }
