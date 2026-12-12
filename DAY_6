@@ -60,3 +60,30 @@ input:10 20 30 40 50 60 70 80 90
 output:10 20 30 
 	   40 50 60
 	   70 80 90
+4.DIAGONAL ELEMENTS IN THE ARRAY.
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc = new Scanner (System.in);
+        int n= sc.nextInt();
+        int arr[][] = new int[n][n];
+        int i,j;
+        for(i=0;i<n;i++){
+            for(j=0;j<n;j++)
+            arr[i][j]=sc.nextInt();
+        }
+        for(i=0;i<n;i++)
+        System.out.print(arr[i][i]+" ");
+        System.out.println();
+        for(i=0;i<n;i++){
+            System.out.print(arr[i][n-1-i]+" ");
+        }
+       
+    }
+}
+Sample Output:
+input:10 20 30 
+	  40 50 60
+      70 80 90
+Output:10 50 90
+	   30 50 70
