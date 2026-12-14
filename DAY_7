@@ -85,3 +85,22 @@ Sample output:
 input:area
 output:3
 Definition of toUpperCase or toLowercase:we can convert the characters to either one of this and calculate the vowels.
+6.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		for(char ch:s.toCharArray())
+		{
+		
+		    ch=(char)(ch+32);
+		    System.out.print(ch);
+		}
+	}
+}
+Sample Output:
+input:APPLE
+output:apple
+7.Toggling the input
