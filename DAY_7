@@ -1,0 +1,13 @@
+1.String
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();//next() - give and take one word
+		System.out.print(s);
+	}
+}
+Sample Output:
+input:NGP CS
+output:NGP CS
