@@ -165,3 +165,26 @@ input:BANANA
 output:B
 
 [printing the duplicate element :>]
+10.Frequency along with the characters
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+	    int arr[]=new int[256];
+		for(char ch:s.toCharArray())
+		{
+		    arr[ch]++;
+		}
+		for(int i=0;i<256;i++){
+		    if(arr[i]>0)
+		    System.out.println((char)(i)+"="+arr[i]);
+		}
+	}
+}
+Sample Output:
+input:BANANA
+output:B=1
+	   A=3
+	   N=2
