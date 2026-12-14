@@ -27,3 +27,41 @@ public class Main
 Sample Output:
 input:Rose
 output:4
+3.Counting words
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		int w=0;
+		for(char ch:s.toCharArray())
+		{
+		 if(ch==' ')
+		 w++;
+		}
+		System.out.print("No.of.Words:"+(w+1));
+	}
+}
+Sample output:
+input:Slow and steady
+output:3
+4.Using trim
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		int w=0;
+		for(char ch:s.toCharArray())
+		{
+		 if(ch==' ')
+		 w++;
+		}
+		System.out.print("No.of.Words:"+(w+1));
+	}
+}
+Sample Output:
+input: Joss Reshma 
+output:2
