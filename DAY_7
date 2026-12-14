@@ -124,3 +124,21 @@ public class Main
 Sample Output:
 input:Apple@123
 output:aPPLE@123
+8.Reversing the String
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s=sc.nextLine();
+		String rev=" ";
+		for(char ch:s.toCharArray())
+		{
+		    rev=ch+rev;
+		}
+		System.out.print(rev);
+	}
+}
+Sample Output:
+input:topic
+output:cipot
