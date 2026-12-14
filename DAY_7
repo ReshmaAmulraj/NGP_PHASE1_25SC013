@@ -229,3 +229,35 @@ class Main{
 Sample Output:
 input:Slow and Steady 
 output:wolS dna ydaetS
+13.Append the string using StringBuilder
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        String s1=sc.nextLine();
+        StringBuilder obj = new StringBuilder(s);
+        obj.append(s1);
+        System.out.print(obj);
+    }
+}
+Sample Output:
+input:Joss
+	  Reshma
+output:JossReshma
+14.Deletion using StringBuilder
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int st=sc.nextInt();
+        int e=sc.nextInt();
+        StringBuilder obj = new StringBuilder(s);
+        obj.delete(st,e);
+        System.out.print(obj);
+    }
+}
+Sample Output:
+input:Happy  0 2
+output:ppy
