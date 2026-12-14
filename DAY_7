@@ -208,3 +208,24 @@ class Main{
 Sample Output:
 input:area
 output:String is not a Palindrome
+12.Reverse the each word in the given sentence
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        String res="";
+        String b[]=s.split(" ");
+        for(String w:b){
+            String rev="";
+            for(char ch:w.toCharArray())
+            rev=ch+rev;
+            res=res+rev+" ";
+        }
+        System.out.print(res.trim());
+        
+    }
+}
+Sample Output:
+input:Slow and Steady 
+output:wolS dna ydaetS
