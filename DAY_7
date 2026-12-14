@@ -261,3 +261,18 @@ class Main{
 Sample Output:
 input:Happy  0 2
 output:ppy
+15.Deletion using index value
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int d=sc.nextInt();
+        StringBuilder obj = new StringBuilder(s);
+        obj.deleteCharAt(d);
+        System.out.print(obj);
+    }
+}
+Sample output:
+input:Reshma 2
+output:rehma
