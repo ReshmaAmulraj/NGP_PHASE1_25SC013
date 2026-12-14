@@ -188,3 +188,23 @@ input:BANANA
 output:B=1
 	   A=3
 	   N=2
+11.String Palindrome
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String rev="";
+        for(char ch:s.toCharArray()){
+            rev=ch+rev;
+         
+        }
+        if(s.equals(rev))
+        System.out.print("String is a Palindrome");
+        else
+        System.out.print("String is not  a Palindrome");
+    }
+}
+Sample Output:
+input:area
+output:String is not a Palindrome
