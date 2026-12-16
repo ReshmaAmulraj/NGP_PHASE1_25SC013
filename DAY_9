@@ -65,3 +65,27 @@ public class Main
 Sample output:
 input:13 Joss
 output:56 Sureka
+4.AREA OF RECTANGE:
+import java.util.*;
+public class Main
+{
+	int length;
+	int breadth;
+	Main(int l,int b){
+	    this.length=l;
+	    this.breadth=b;
+	}
+	void area(){
+	    System.out.println("Area:"+(length*breadth));
+	}
+	public static void main(String[] args) {
+	    Scanner obj = new Scanner(System.in);
+	    int l=obj.nextInt();
+	    int b=obj.nextInt();
+	    Main obj1 = new Main(l,b);
+		obj1.area();
+	}
+}
+Sample Output:
+input: 5 4 
+output:Area:20
