@@ -113,3 +113,29 @@ public class Main
 	}
 }
 6.PERFECT SQAURE(USING METHOD WITH NO ARG AND NO RETURN TYPE)
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();
+        int x=0;
+        for(int i=1;i<=n/2;i++){
+            if(i*i==n){
+                x=1;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+        if(x==0){
+            System.out.print("Not a perfect square");
+        }
+    }
+    
+	public static void main(String[] args) {
+	    Main obj = new Main();
+		obj.ps();
+	}
+}
+Sample Output:
+input:4
+output:Perfect Square.
