@@ -14,3 +14,24 @@ public class Main
 	}
 }
 OUTPUT:0 null
+2.PARAMETERIZED CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+	int rollno;
+	String name;
+	Main(int r,String n){
+	    this.rollno=r;
+	    this.name=n;
+	    System.out.print(rollno+" "+name);
+	}
+	public static void main(String[] args) {
+	    Scanner obj = new Scanner(System.in);
+	    int r=obj.nextInt();
+	    String n=obj.nextLine();
+	    Main obj1 = new Main(r,n);
+	}
+}
+Sample output:
+input:13 Joss
+output:13 Joss
