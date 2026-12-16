@@ -1,0 +1,16 @@
+1.DEFAULT CONSTRUCTOR:
+import java.util.*;
+public class Main
+{
+	int rollno;
+	String name;
+	Main(){
+	    System.out.print(rollno+" "+name);
+	}
+	public static void main(String[] args) {
+	    Main obj = new Main();
+	    
+		
+	}
+}
+OUTPUT:0 null
