@@ -136,3 +136,26 @@ public class Main
 		g.gen1();
 	}
 }
+5.FINAL KEYWORD
+import java.util.*;
+final class A
+{
+    void display2(){
+        System.out.println("Class A");
+    }
+}
+class B extends A{
+    final void display1(){
+        System.out.println("Class B");
+    }
+}
+public class Main{
+    public static void main (String[] args) {
+        final a=5;
+        a=10;
+        B obj = new B();
+        obj.display1();
+        obj.display2();
+    }
+}
+OUTPUT:It throws an error
