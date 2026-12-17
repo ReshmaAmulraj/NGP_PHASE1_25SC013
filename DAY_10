@@ -159,3 +159,49 @@ public class Main{
     }
 }
 OUTPUT:It throws an error
+6.BANK QUESTION
+import java.util.*;
+class BankAccount{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder(){
+        return accountHolder;
+    }
+    public double getBalance(){
+        return balance;
+    }
+    public void deposit(double amount){
+        if(amount>0){
+            balance=balance+amount;
+            System.out.print("Amount deposited");
+        }
+        else
+        System.out.print("Invalid deposit amount");
+    }
+    public void withdraw(double amount){
+        if(amount>0 && amount<=balance){
+            balance=balance-amount;
+            System.out.print("Withdraw successful");
+        }
+        else
+        System.out.print("Insufficient balance or Invalid amount");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        BankAccount obj = new BankAccount("aaa",500);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
+Sample Output:
