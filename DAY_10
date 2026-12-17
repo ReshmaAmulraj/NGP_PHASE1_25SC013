@@ -44,7 +44,7 @@ class Son extends Father{
 public class Main
 {
 	public static void main(String[] args) {
-	    System.out.println("Multilevel inheritance");
+	    System.out.println("----Multilevel inheritance----");
 	    System.out.println("Son's properties");
 		Son s= new Son();
 		s.gen3();
