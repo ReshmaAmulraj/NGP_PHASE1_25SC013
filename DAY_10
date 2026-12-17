@@ -204,4 +204,4 @@ class Main{
         System.out.println("Balance after withdraw "+obj.getBalance());
     }
 }
-Sample Output:
+
