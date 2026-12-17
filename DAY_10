@@ -59,3 +59,37 @@ public class Main
 		g.gen1();
 	}
 }
+3.HIERARCHIAL INHERITANCE
+import java.util.*;
+class Father{
+    void gen1(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen21(){
+        System.out.println("Diamond");
+    }
+}
+class  Daughter extends Father{
+    void gen22(){
+        System.out.println("Platinum");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    System.out.println("----Hierarchial inheritance----");
+	    System.out.println("Son's properties");
+		Son s= new Son();
+		s.gen21();
+		s.gen1();
+		System.out.println("Daughter's properties");
+		Daughter d=new Daughter();
+		d.gen22();
+		d.gen1();
+		System.out.println("Father's properties");
+		Father f=new Father();
+		f.gen1();
+	}
+}
