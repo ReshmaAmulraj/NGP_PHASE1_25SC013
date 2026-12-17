@@ -24,3 +24,38 @@ Output:
 Silver
 Silver
 Gold
+2.MULTILEVEL INHERITANCE
+import java.util.*;
+class Grandfather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.print("Diamond");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    System.out.println("Multilevel inheritance");
+	    System.out.println("Son's properties");
+		Son s= new Son();
+		s.gen3();
+		s.gen2();
+		s.gen1();
+		System.out.println("Father's properties");
+		Father f=new Father();
+		f.gen2();
+		f.gen1();
+		System.out.println("Grandfather's properties");
+		Grandfather g=new Grandfather();
+		g.gen1();
+	}
+}
