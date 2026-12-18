@@ -1,4 +1,5 @@
 1.POLYMORPHISM:
+(i) DIFFERENT NUMBER OF PARAMETERS:
 import java.util.*;
 public class Main
 {
