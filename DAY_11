@@ -23,6 +23,7 @@ Sample Output:
 input:3 5 3
 Output: 8
         11
+
 (ii)DIFFERENT TYPES OF PARAMETER:
 import java.util.*;
 public class Main
@@ -63,11 +64,9 @@ public class Main
 	    m.display(b,a);
 	}
 }
+
 (iv)METHOD OVERLOADING
-You are asked to develop a Java application using the concept of Method Overloading.
-
-Create a class named Student with the following details:
-
+You are asked to develop a Java application using the concept of Method Overloading.Create a class named Student with the following details:
 Student Information:
 - Student Name
 - Register Number
@@ -163,6 +162,7 @@ switch(n)
 s.display(total);
     }
 }
+
 2.METHOD OVERRIDING
 import java.util.*;
 class Payment{
@@ -192,7 +192,7 @@ OUTPUT:
 Pin is required.
 Number and expiry date is required.
 
-(i)A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
+(i) A software development company is developing a Shape Area Calculation System for an educational application. The application should calculate the area of different geometric shapes, including Circle, Rectangle, and Triangle.
 To ensure code reusability and achieve runtime polymorphism, the company decides to implement the application using Java Object-Oriented Programming concepts.
 Develop a Java program by fulfilling the following requirements:
 1. Create a parent class named Shape with a constructor to initialize the application and a method named calculateArea().
@@ -266,6 +266,7 @@ class Main{
         tt.calculateArea();
     }
 }
+
 3.ABSTRACT CLASS
 import java.util.*;
 abstract class Vehicle{
@@ -291,8 +292,9 @@ class Main{
 }
 Output: Car starts by using the key.
 		Bike starts by using the self start.
+
 4.INTERFACE
-mport java.util.*;
+import java.util.*;
 interface Camera{
     void photo();
 }
@@ -317,3 +319,66 @@ class Main{
 }
 Output:Clarity is good
 	   Sound is clear without noise.
+(i)An online shopping application supports different payment methods such as Google Pay and Credit Card.
+The application wants to implement a common interface called Payment to process different payment methods.
+Requirements:
+1. Create an interface Payment.
+2. Declare an abstract method pay(double amount).
+3. Create two classes GooglePay and CreditCard that implement the interface.
+4. Override the pay() method in both classes.
+5. Get the payment amount and payment choice from the user.
+6. Display the payment details.
+SOLUTION:
+import java.util.*;
+interface Payment {
+    void pay(double amount);
+}
+
+class GooglePay implements Payment {
+    public void pay(double amount) {
+        System.out.println("Payment Method: Google Pay");
+        System.out.println("Amount Paid: Rs." + amount);
+        System.out.println("Payment Successful!");
+    }
+}
+
+class CreditCard implements Payment {
+    public void pay(double amount) {
+        System.out.println("Payment Method: Credit Card");
+        System.out.println("Amount Paid: Rs." + amount);
+        System.out.println("Payment Successful!");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter payment amount: ");
+        double amount = sc.nextDouble();
+
+        System.out.println("Choose Payment Method:");
+        System.out.println("1. Google Pay");
+        System.out.println("2. Credit Card");
+
+        System.out.print("Enter your choice: ");
+        int choice = sc.nextInt();
+
+        Payment p;
+
+        if (choice == 1) {
+            p = new GooglePay();
+            p.pay(amount);
+        }
+        else if (choice == 2) {
+            p = new CreditCard();
+            p.pay(amount);
+        }
+        else {
+            System.out.println("Invalid Payment Choice!");
+        }
+
+        sc.close();
+    }
+}
