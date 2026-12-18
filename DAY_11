@@ -44,3 +44,22 @@ public class Main
 	    m.display(c,d);
 	}
 }
+(iii)DIFFERENT ORDER OF PARAMETER
+import java.util.*;
+public class Main
+{
+    void display(int a,char b){
+        System.out.println(a+" "+b);
+    }
+    void display(char b,int a){
+        System.out.println(b+" "+a);
+    }
+	public static void main(String[] args) {
+	    Scanner obj = new Scanner(System.in);
+	    int a=obj.nextInt();
+	    char b=obj.next().charAt(0);
+	    Main m = new Main();
+	    m.display(a,b);
+	    m.display(b,a);
+	}
+}
