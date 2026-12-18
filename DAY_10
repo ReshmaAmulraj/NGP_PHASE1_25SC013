@@ -1,4 +1,4 @@
-1.SINGLE INHERITANCE
+1.SINGLE INHERITANCE:
 import java.util.*;
 class Grandfather{
     void gen1(){
