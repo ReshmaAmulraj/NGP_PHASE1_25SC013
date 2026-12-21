@@ -81,6 +81,10 @@ public class Main
 		obj.remove(Integer.valueOf(100));
 		System.out.println(obj);
 		System.out.println(obj.size());
+		System.out.println(obj.contains(10));
+		obj.clear();
+		System.out.println(obj);
+		System.out.println(obj.isEmpty());
 	}
 }
 
