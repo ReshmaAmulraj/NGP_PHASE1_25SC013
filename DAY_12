@@ -159,3 +159,36 @@ obj.clear();
 14. isEmpty()
 Checks whether list is empty.
 obj.isEmpty();
+
+EXAMPLE:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		LinkedList obj = new LinkedList();
+		obj.add(10);
+		obj.add(20);
+		System.out.println("After adding the elements in the list: "+obj);
+		obj.addFirst(30);
+		System.out.println("Element added at the first: "+obj);
+		obj.addLast(40);
+		System.out.println("Element added to the last: "+obj);
+		System.out.println("Getting the 3 index value: "+obj.get(3));
+		System.out.println("Getting the first index value: "+obj.getFirst());
+		System.out.println("Getting the last index value: "+obj.getLast());
+		obj.set(1,100);
+		System.out.println("Replace an element: "+obj);
+		obj.remove(2);
+		System.out.println("Remove the element of the specific index: "+obj);
+		obj.removeFirst();
+		System.out.println("Remove the first element: "+obj);
+		obj.removeLast();
+		System.out.println("Remove the last element:  "+obj);
+		System.out.println("Check whether the element is present or not: "+obj.contains(100));
+		System.out.println("Size of the element: "+obj.size());
+		obj.clear();
+		System.out.println("Cleared all the elements: "+obj);
+		System.out.println("Check whether is empty or not: "+obj.isEmpty());
+		
+	}
+}
