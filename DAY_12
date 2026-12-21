@@ -413,3 +413,5 @@ Output
 true 
 15. firstElement() 
 Returns the bottom (first) element
+
+EXAMPLE:
