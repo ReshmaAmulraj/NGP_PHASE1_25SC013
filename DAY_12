@@ -1,0 +1,15 @@
+1.ArrayList:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		ArrayList obj = new ArrayList();
+		obj.add(10);
+		obj.add(30);
+		obj.add(34.55);
+		obj.add('a');
+		obj.add("Resh");
+		System.out.println(obj);
+	}
+}
+Output:[10,30,34.55,a,Resh]
