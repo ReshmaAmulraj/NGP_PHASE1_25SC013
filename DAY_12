@@ -267,3 +267,33 @@ Total Amount: Rs. 5000
 Discount: 20%
 Discount Amount: Rs. 1000
 Final Bill Amount: Rs. 4000
+
+SOLUTION:
+import java.util.*;
+public class Shopping
+{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+  ArrayList<Integer>a=new ArrayList<Integer>();
+  int n,i;
+  n=sc.nextInt();
+  for(i=0;i<n;i++)
+  a.add(sc.nextInt());
+  int sum =0;
+  for(int num:a)
+  sum = sum+num;
+  System.out.println("Total amount:"+sum);
+  if(sum<1000)
+  System.out.println("Discount:0%");
+  else if(sum>=1000 &&sum<=2999){
+  System.out.println("discount:10%");
+  System.out.println("Final rate: "+(sum - (sum*0.10)));}
+  else if(sum>=3000&&sum<=4999){
+  System.out.println("Discount:15%");
+  System.out.println("Final rate: "+(sum - (sum*0.15)));}
+  else{
+  System.out.println("Discount:20%");
+  System.out.println("Final rate: "+(sum - (sum*0.20)));}
+}
+}
+
