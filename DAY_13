@@ -579,3 +579,21 @@ q.add(10);
 q.add(20);
 q.add(30);
 q.clear();
+
+PRIORITY QUEUE:
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        PriorityQueue obj = new PriorityQueue();
+        obj.add(12);
+        obj.add(15);
+        obj.add(4);
+        obj.add(3);
+        obj.add(6);
+        obj.add(1);
+        System.out.println(obj);
+    }
+}
+OUTPUT:[1,4,3,16,6,12]
+
+QUEUE EXAMPLE:
