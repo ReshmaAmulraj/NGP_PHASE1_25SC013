@@ -415,3 +415,75 @@ true
 Returns the bottom (first) element
 
 EXAMPLE:
+import java.util.*;
+class Main  {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Stack<Integer> st = new Stack<>();
+
+        System.out.println("Enter the number of elements to push:");
+        int n = sc.nextInt();
+
+        System.out.println("Enter " + n + " elements:");
+        for (int i = 0; i < n; i++) {
+            st.push(sc.nextInt());
+        }
+        System.out.println("Pushing elements: " + st);
+
+        System.out.println("Popped element: " + st.pop());
+        System.out.println("Stack after pop: " + st);
+
+        System.out.println("Peek element: " + st.peek());
+        System.out.println("Is stack empty (empty()): " + st.empty());
+
+        System.out.println("Enter element to search:");
+        int searchVal = sc.nextInt();
+        System.out.println("Position from top: " + st.search(searchVal));
+
+        System.out.println("Enter element to add:");
+        st.add(sc.nextInt());
+        System.out.println("Stack after add: " + st);
+
+        System.out.println("Enter index to get element:");
+        int getIdx = sc.nextInt();
+        System.out.println("Element at index " + getIdx + ": " + st.get(getIdx));
+
+        System.out.println("Enter index and new value to set:");
+        int setIdx = sc.nextInt();
+        int setVal = sc.nextInt();
+        st.set(setIdx, setVal);
+        System.out.println("Stack after set: " + st);
+
+        System.out.println("Enter element to check contains:");
+        int checkVal = sc.nextInt();
+        System.out.println("Contains " + checkVal + ": " + st.contains(checkVal));
+
+        System.out.println("Enter index to remove:");
+        int remIdx = sc.nextInt();
+        st.remove(remIdx);
+        System.out.println("Stack after remove by index: " + st);
+
+        System.out.println("Enter element value to remove:");
+        int remVal = sc.nextInt();
+        st.remove(Integer.valueOf(remVal));
+        System.out.println("Stack after remove by value: " + st);
+
+        st.clear();
+        System.out.println("Stack after clear: " + st);
+
+        System.out.println("Enter the number of elements to push again:");
+        int n2 = sc.nextInt();
+
+        System.out.println("Enter " + n2 + " elements:");
+        for (int i = 0; i < n2; i++) {
+            st.push(sc.nextInt());
+        }
+        System.out.println("Pushing elements: " + st);
+
+        System.out.println("Size of stack: " + st.size());
+        System.out.println("Is stack empty (isEmpty()): " + st.isEmpty());
+        System.out.println("First (bottom) element: " + st.firstElement());
+
+        sc.close();
+    }
+}
