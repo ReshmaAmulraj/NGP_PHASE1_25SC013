@@ -597,3 +597,32 @@ public class Main{
 OUTPUT:[1,4,3,16,6,12]
 
 QUEUE EXAMPLE:
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(20);
+        q.add(30);
+        System.out.println("Add Element in Queue: "+q);
+        q.offer(40);
+        q.offer(50);
+        q.offer(60);
+        System.out.println("offer Element in Queue: "+q);
+        q.remove();
+        System.out.println("Remove Element in Queue: "+q);
+        q.poll();
+        System.out.println("poll Element in Queue: "+q);
+        q.element();
+        System.out.println(" Element in Queue: "+q);
+        q.peek();
+        System.out.println("peek Element in Queue: "+q);
+        System.out.println("Size Element in Queue: "+q.size());
+        System.out.println("Element in Queue is Present: "+q.isEmpty());
+        System.out.println("Element in Queue: "+q.contains(20));
+        q.clear();
+        System.out.println(q);
+}
+}
