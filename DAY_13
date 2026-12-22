@@ -1,0 +1,39 @@
+1.HashSet:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+    HashSet obj = new HashSet();
+    obj.add(10);
+    obj.add(20);
+    obj.add(80);
+    obj.add(12);
+    System.out.println(obj);
+    }
+}
+Output:[80,20,10,12]
+2.LinkedHashSet:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+    LinkedHashSet obj = new LinkedHashSet();
+    obj.add(10);
+    obj.add(20);
+    obj.add(80);
+    obj.add(12);
+    System.out.println(obj);
+    }
+}
+Output:[10,20,80,12]
+3.TreeSet:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+    TreeSet obj = new TreeSet();
+    obj.add(10);
+    obj.add(20);
+    obj.add(12);
+    obj.add(4);
+    System.out.println(obj);
+    }
+}
+Output:[4,10,12,20]
