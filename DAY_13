@@ -626,3 +626,65 @@ Queue<Integer> q = new LinkedList<>();
         System.out.println(q);
 }
 }
+
+PRIORITY QUEUE:
+BUILT-IN FUNCTION:
+1. add(): Inserts an element into the priority queue based on priority. Throws an exception if the element cannot be compared or is null.
+2. offer(): Inserts an element into the priority queue. Returns true if the insertion is successful.
+3. remove(): Removes and returns the highest-priority (smallest) element. Throws an exception if the queue is empty.
+4. poll(): Removes and returns the highest-priority element. Returns null if the queue is empty.
+5. element(): Returns the highest-priority element without removing it. Throws an exception if the queue is empty.
+6. peek(): Returns the highest-priority element without removing it. Returns null if the queue is empty.
+7. size(): Returns the total number of elements present in the priority queue.
+8. isEmpty(): Checks whether the priority queue is empty. Returns true if empty, otherwise false.
+9. contains(): Checks whether the specified element is present in the priority queue.
+10. clear(): Removes all elements from the priority queue.
+11. comparator(): Returns the comparator used to order the elements, or null if natural ordering is used.
+
+EXAMPLE:
+import java.util.*;
+public class PriorityQueueDemo {
+    public static void main(String[] args) {
+        PriorityQueue<Integer> pq1 = new PriorityQueue<>();
+        pq1.add(30);
+        pq1.add(10);
+        pq1.add(20);
+        PriorityQueue<Integer> pq2 = new PriorityQueue<>();
+        pq2.offer(30);
+        pq2.offer(10);
+        pq2.offer(20);
+        PriorityQueue<Integer> pq3 = new PriorityQueue<>();
+        pq3.add(30);
+        pq3.add(10);
+        pq3.remove();
+        PriorityQueue<Integer> pq4 = new PriorityQueue<>();
+        pq4.add(30);
+        pq4.add(10);
+        pq4.poll();
+        PriorityQueue<Integer> pq5 = new PriorityQueue<>();
+        pq5.add(30);
+        pq5.add(10);
+        pq5.element();
+        PriorityQueue<Integer> pq6 = new PriorityQueue<>();
+        pq6.add(30);
+        pq6.add(10);
+        pq6.peek();
+        PriorityQueue<Integer> pq7 = new PriorityQueue<>();
+        pq7.add(10);
+        pq7.add(20);
+        pq7.size();
+        PriorityQueue<Integer> pq8 = new PriorityQueue<>();
+        pq8.add(10);
+        pq8.isEmpty();
+        PriorityQueue<Integer> pq9 = new PriorityQueue<>();
+        pq9.add(10);
+        pq9.add(20);
+        pq9.contains(20);
+        PriorityQueue<Integer> pq10 = new PriorityQueue<>();
+        pq10.add(10);
+        pq10.add(20);
+        pq10.clear();
+        PriorityQueue<Integer> pq11 = new PriorityQueue<>(Collections.reverseOrder());
+        pq11.comparator();
+    }
+}
