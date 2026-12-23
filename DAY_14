@@ -29,7 +29,7 @@ public class Main
 		display(n);
 	  }
 }
-SUM OF N NATURAL NUMBERS:
+1)SUM OF N NATURAL NUMBERS:
 import java.util.*;
 public class Main
 {
@@ -44,5 +44,21 @@ public class Main
 	    int n=obj.nextInt();
 		int ans=sum(n);
 		System.out.println("Sum of n natural numbers: "+ans);
+	}
+}
+2)FACTORIAL:
+import java.util.*;
+public class Main
+{
+    static int fact(int n){
+        if(n==0||n==1)
+        return 1;
+        return n*fact(n-1);
+    }
+	public static void main(String[] args) {
+	    Scanner obj= new Scanner(System.in);
+	    int n=obj.nextInt();
+		int ans=fact(n);
+		System.out.println("Factirial: "+ans);
 	}
 }
