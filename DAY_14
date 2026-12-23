@@ -111,3 +111,20 @@ public class Main
 		System.out.println("Product of each digit:"+ans);
 	}
 }
+5)POWER OF THE GIVEN NUMBER:
+import java.util.*;
+public class Main
+{
+    static int power(int x,int n){
+        if(n==0)
+        return 1;
+        return x*power(x,n-1);
+    }
+	public static void main(String[] args) {
+	    Scanner obj= new Scanner(System.in);
+	    int base=obj.nextInt();
+	    int power=obj.nextInt();
+	    int a=power(base,power);
+        System.out.println("Power of the given number: "+a);
+	}
+}
