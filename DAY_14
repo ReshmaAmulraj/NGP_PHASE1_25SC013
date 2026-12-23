@@ -14,8 +14,8 @@ public class Main
 		display(n);
 	  }
   }
-  HEAD RECURSION:
-  import java.util.*;
+HEAD RECURSION:
+import java.util.*;
 public class Main
 {
     static void display(int n){
@@ -28,4 +28,21 @@ public class Main
 		int n=3;
 		display(n);
 	  }
+}
+SUM OF N NATURAL NUMBERS:
+import java.util.*;
+public class Main
+{
+    static int sum(int n){
+        if(n==0)
+        return 0;
+        int res = sum(n-1);
+        return n+res;
+    }
+	public static void main(String[] args) {
+	    Scanner obj= new Scanner(System.in);
+	    int n=obj.nextInt();
+		int ans=sum(n);
+		System.out.println("Sum of n natural numbers: "+ans);
+	}
 }
