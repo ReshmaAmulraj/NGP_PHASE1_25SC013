@@ -102,7 +102,7 @@ public class Main
         if(n==0)
         return 1;
         int res=pd(n/10);
-        return res*(n%10);
+        return res*(n%10);//pd(n/10)*(n%10);
     }
 	public static void main(String[] args) {
 	    Scanner obj= new Scanner(System.in);
