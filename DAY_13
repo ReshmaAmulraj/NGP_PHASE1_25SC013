@@ -688,3 +688,97 @@ public class PriorityQueueDemo {
         pq11.comparator();
     }
 }
+
+DEQUE:
+BUILT-IN FUNCTION:
+1.addFirst(): Inserts an element at the front of the deque. Throws an exception if the deque is full.
+2.addLast(): Inserts an element at the end of the deque. Throws an exception if the deque is full.
+3.offerFirst(): Inserts an element at the front of the deque. Returns true if successful, otherwise false.
+4.offerLast(): Inserts an element at the end of the deque. Returns true if successful, otherwise false.
+5.removeFirst(): Removes and returns the first element from the deque. Throws an exception if empty.
+6.removeLast(): Removes and returns the last element from the deque. Throws an exception if empty.
+7.pollFirst(): Removes and returns the first element from the deque. Returns null if empty.
+8.pollLast(): Removes and returns the last element from the deque. Returns null if empty.
+9.getFirst(): Returns the first element without removing it. Throws an exception if empty.
+10.getLast(): Returns the last element without removing it. Throws an exception if empty.
+11.peekFirst(): Returns the first element without removing it. Returns null if empty.
+12.peekLast(): Returns the last element without removing it. Returns null if empty.
+13.push(): Inserts an element at the front of the deque (stack operation).
+14.pop(): Removes and returns the first element from the deque (stack operation).
+15.size(): Returns the total number of elements present in the deque.
+16.isEmpty(): Checks whether the deque is empty. Returns true if empty, otherwise false.
+17.contains(): Checks whether the specified element is present in the deque.
+18.clear(): Removes all elements from the deque
+
+EXAMPLE:
+import java.util.*;
+public class DequeDemo {
+    public static void main(String[] args) {
+        Deque<Integer> dq1 = new ArrayDeque<>();
+        dq1.addFirst(10);
+        dq1.addFirst(20);
+        Deque<Integer> dq2 = new ArrayDeque<>();
+        dq2.addLast(10);
+        dq2.addLast(20);
+        Deque<Integer> dq3 = new ArrayDeque<>();
+        dq3.offerFirst(10);
+        dq3.offerFirst(20);
+        Deque<Integer> dq4 = new ArrayDeque<>();
+        dq4.offerLast(10);
+        dq4.offerLast(20);
+        Deque<Integer> dq5 = new ArrayDeque<>();
+        dq5.addLast(10);
+        dq5.addLast(20);
+        dq5.removeFirst();
+        Deque<Integer> dq6 = new ArrayDeque<>();
+        dq6.addLast(10);
+        dq6.addLast(20);
+        dq6.removeLast();
+        Deque<Integer> dq7 = new ArrayDeque<>();
+        dq7.addLast(10);
+        dq7.addLast(20);
+        dq7.pollFirst();
+        Deque<Integer> dq8 = new ArrayDeque<>();
+        dq8.addLast(10);
+        dq8.addLast(20);
+        dq8.pollLast();
+        Deque<Integer> dq9 = new ArrayDeque<>();
+        dq9.addLast(10);
+        dq9.addLast(20);
+        dq9.getFirst();
+        Deque<Integer> dq10 = new ArrayDeque<>();
+        dq10.addLast(10);
+        dq10.addLast(20);
+        dq10.getLast();
+        Deque<Integer> dq11 = new ArrayDeque<>();
+        dq11.addLast(10);
+        dq11.addLast(20);
+        dq11.peekFirst();
+        Deque<Integer> dq12 = new ArrayDeque<>();
+        dq12.addLast(10);
+        dq12.addLast(20);
+        dq12.peekLast();
+        Deque<Integer> dq13 = new ArrayDeque<>();
+        dq13.push(10);
+        dq13.push(20);
+        Deque<Integer> dq14 = new ArrayDeque<>();
+        dq14.push(10);
+        dq14.push(20);
+        dq14.pop();
+        Deque<Integer> dq15 = new ArrayDeque<>();
+        dq15.addLast(10);
+        dq15.addLast(20);
+        dq15.size();
+        Deque<Integer> dq16 = new ArrayDeque<>();
+        dq16.addLast(10);
+        dq16.isEmpty();
+        Deque<Integer> dq17 = new ArrayDeque<>();
+        dq17.addLast(10);
+        dq17.addLast(20);
+        dq17.contains(20);
+        Deque<Integer> dq18 = new ArrayDeque<>();
+        dq18.addLast(10);
+        dq18.addLast(20);
+        dq18.clear();
+    }
+}
