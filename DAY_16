@@ -304,3 +304,53 @@ public class Main
 	    m.se(40);
 	}
 }
+7.DOUBLY LINKEDLIST:
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+public class Main
+{
+		Node head,tail;
+		void insert(int d){
+		    Node n=new Node(d);
+		    if(head==null){
+		        head=n;
+		        tail=n;
+		    }
+		    else{
+		        tail.next=n;
+		        n.prev=tail;
+		        tail=n;
+		    }
+		}
+		void display(){
+		    if(head==null){
+		        System.out.print("Linked list is empty");
+		        return;
+		    }
+		    else{
+		        Node tail=head;
+		        while(tail!=null){
+		            System.out.print(tail.data+" ");
+		            tail=tail.next;
+		        }
+		    }
+		}
+		public static void main(String[] args) {
+		Scanner obj=new Scanner(System.in);
+	    int	d=obj.nextInt();
+	    Main m =new Main();
+	    while(d!=-1){
+	        m.insert(d);
+	        d=obj.nextInt();
+	    }
+	    m.display();
+	}
+}
