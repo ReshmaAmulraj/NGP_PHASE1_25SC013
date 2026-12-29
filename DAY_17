@@ -1,4 +1,4 @@
-DOUBLY LINKEDLIST:
+CIRCULAR DOUBLY LINKEDLIST:
 import java.util.*;
 class Node{
     int data;
