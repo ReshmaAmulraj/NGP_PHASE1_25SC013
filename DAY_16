@@ -483,6 +483,56 @@ Sample Input 1
 10 20 30
 Sample Output 1
 30 20 10
+
+SOLUTION:
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int d) {
+        data = d;
+        next = null;
+    }
+}
+
+public class Main {
+    Node head;
+
+    void insert(int d) {
+        Node n = new Node(d);
+
+        n.next = head;
+        head = n;
+    }
+
+    void display() {
+        Node temp = head;
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        Main m = new Main();
+
+        int n = sc.nextInt();
+
+        for (int i = 0; i < n; i++) {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+
+        m.display();
+    }
+}
+
 9.SPECIFIC OCCURENCE OF THE ELEMENT:
 import java.util.*;
 class Node{
@@ -535,4 +585,55 @@ public class Main
 	    }
 	    m.ose(10);
 	}
+}
+10.CIRCULAR SINGLY LINKED LIST:
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head ==null){
+            head=n;
+            tail=n;
+            tail.next=head;
+        }
+        else {
+            tail.next=n;
+            tail=n;
+            tail.next=head;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.println("Circular linked list is null");
+            return;
+        }
+        else{
+            Node temp=head;
+            do{
+                System.out.print(temp.data+" ");
+                temp=temp.next;
+            }while(temp!=head);
+        
+        }
+    }
+    public static void main(String[] args){
+        		Scanner obj=new Scanner(System.in);
+	    int	d=obj.nextInt();
+	    Main m =new Main();
+	    while(d!=-1){
+	        m.insert(d);
+	        d=obj.nextInt();
+	    }
+	    m.display();
+
+    }
 }
