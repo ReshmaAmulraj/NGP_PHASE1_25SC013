@@ -1,3 +1,4 @@
+1.STACK
 import java.util.*;
 class Stack{
     int n;
@@ -76,9 +77,7 @@ public class Main
 		            return;
 		        default:
 		            System.out.println("Invalid choice");
-		        
+		         }
 		    }
-		    
-		}
-	}
+	  }
 }
