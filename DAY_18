@@ -81,3 +81,88 @@ public class Main
 		    }
 	  }
 }
+2.STACK USING LINKED LIST:
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Stack{
+    private Node top;
+    Stack(){
+        this.top=null;
+    }
+    void push(int d){
+        Node n =new Node(d);
+        n.next=top;
+        top=n;
+        System.out.println(top.data);
+    }
+    void pop(){
+        if(top==null){
+            System.out.println("stack underflow");
+            return;
+        }
+        System.out.println(top.data+" ");
+        top=top.next;
+    }
+    void peek(){
+        if(top==null){
+            System.out.println("stack underflow");
+            return;
+        }
+        System.out.println(top.data+" ");
+    }
+    void display(){
+        if(top==null){
+            System.out.println("Stack underflow");
+            return;
+        }
+        Node temp=top;
+        while(temp!=null){
+            System.out.println(temp.data+" ");
+            temp=temp.next;
+            }
+        System.out.println();
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner obj = new Scanner(System.in);
+		Stack s= new Stack();
+		while(true){
+		    System.out.println("1.push");
+		    System.out.println("2.pop");
+		    System.out.println("3.peek");
+		    System.out.println("4.display");
+		    System.out.println("5.exit");
+		    System.out.println("Enter your choice: ");
+		    int n=obj.nextInt();
+		    switch(n){
+		        case 1:
+		            System.out.println("Enter the element: ");
+		            int d=obj.nextInt();
+		            s.push(d);
+		            break;
+		        case 2:
+		            s.pop();
+		            break;
+		        case 3:
+		            s.peek();
+		            break;
+		        case 4:
+		            s.display();
+		            break;
+		        case 5:
+		            return;
+		        default:
+		            System.out.println("Invalid choice");
+		         }
+		    }
+	  }
+}
